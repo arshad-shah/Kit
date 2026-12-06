@@ -10,7 +10,7 @@
 		"url": "git+https://github.com/arshad-shah/kit.git",
 		"directory": "packages/log-kit"
 	},
-	"homepage": "https://kit.arshadshah.com/log-kit",
+	"homepage": "https://docs.arshadshah.com/kit/log-kit/overview/",
 	"bugs": "https://github.com/arshad-shah/kit/issues",
 	"type": "module",
 	"sideEffects": false,

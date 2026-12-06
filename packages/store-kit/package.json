@@ -10,7 +10,7 @@
 		"url": "git+https://github.com/arshad-shah/kit.git",
 		"directory": "packages/store-kit"
 	},
-	"homepage": "https://kit.arshadshah.com/store-kit",
+	"homepage": "https://docs.arshadshah.com/kit/store-kit/overview/",
 	"bugs": "https://github.com/arshad-shah/kit/issues",
 	"type": "module",
 	"sideEffects": false,

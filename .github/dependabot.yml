@@ -19,7 +19,7 @@ updates:
       root-devdeps:
         dependency-type: development
 
-  # Docs site (Astro, Starlight, sharp, typedoc) - private, no changeset needed
+  # API reference generator (typedoc) - private, no changeset needed
   - package-ecosystem: npm
     directory: "/apps/docs"
     schedule:

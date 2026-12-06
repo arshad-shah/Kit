@@ -10,7 +10,7 @@
 		"url": "git+https://github.com/arshad-shah/kit.git",
 		"directory": "packages/config-kit"
 	},
-	"homepage": "https://kit.arshadshah.com/config-kit",
+	"homepage": "https://docs.arshadshah.com/kit/config-kit/overview/",
 	"bugs": "https://github.com/arshad-shah/kit/issues",
 	"type": "module",
 	"sideEffects": false,

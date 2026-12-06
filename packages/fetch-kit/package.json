@@ -10,7 +10,7 @@
 		"url": "git+https://github.com/arshad-shah/kit.git",
 		"directory": "packages/fetch-kit"
 	},
-	"homepage": "https://kit.arshadshah.com/fetch-kit",
+	"homepage": "https://docs.arshadshah.com/kit/fetch-kit/overview/",
 	"bugs": "https://github.com/arshad-shah/kit/issues",
 	"type": "module",
 	"sideEffects": false,
