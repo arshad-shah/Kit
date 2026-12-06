@@ -13,8 +13,22 @@ overrides:
   yaml: ^2.8.3
   tmp: ^0.2.6
   devalue: ^5.8.1
-  ws: ^8.20.1
-  qs: ^6.15.2
+  # GHSA-37g9-w4hg-h9qr (ws < 8.23.0)
+  ws: ^8.23.0
+  # GHSA-x5fp-wj9c-mxmx, GHSA-4mjr-xmp4-gh2g, GHSA-6pq8-jhm2-2vcw (qs <= 6.16.0)
+  qs: ^6.16.1
   esbuild: ^0.28.1
   vitest: ^3.2.6
   '@vitest/coverage-v8': ^3.2.6
+  # GHSA-5gmw-xhrv-c9v3, GHSA-85c8-ppgw-ccpr (tinypool < 2.1.2, critical), via vitest 3.
+  # vitest 4 drops tinypool but changes v8 coverage counts below the 95% gate.
+  tinypool: ^2.1.2
+  # GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f (cross-spawn < 7.1.1),
+  # via @changesets/cli > spawndamnit and @stryker-mutator/core
+  cross-spawn: ^7.1.1
+  # GHSA-52cp-r559-cp3m, GHSA-5p4m-2wfm-xmqj, GHSA-2883-xcg3-v3hh, GHSA-h67p-54hq-rp68
+  # (js-yaml < 3.15.2 and 4.x < 4.3.2), via @changesets/cli
+  'js-yaml@^3': ^3.15.2
+  'js-yaml@^4': ^4.3.2
+  # GHSA-587h-7wmj-h5pm and five lower-severity vite advisories (vite 7.x <= 7.3.6), via vitest
+  vite: ^7.3.7

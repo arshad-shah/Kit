@@ -108,7 +108,7 @@ root.removeTransport("console");
 createLogger({ level: "silent" });
 ```
 
-See [Host loggers](https://kit.arshadshah.com/log-kit/host-loggers) for the full
+See [Host loggers](https://docs.arshadshah.com/kit/log-kit/host-loggers/) for the full
 wrapping guide.
 
 ## What you get
@@ -125,7 +125,7 @@ wrapping guide.
 
 ## Documentation
 
-[https://kit.arshadshah.com/log-kit](https://kit.arshadshah.com/log-kit)
+[https://docs.arshadshah.com/kit/log-kit/overview/](https://docs.arshadshah.com/kit/log-kit/overview/)
 
 ## License
 

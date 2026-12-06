@@ -4,7 +4,7 @@
 
 | You want to...                                     | Go here                                                                                       |
 | -------------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| Read the docs                                      | [kit.arshadshah.com](https://kit.arshadshah.com)                                              |
+| Read the docs                                      | [docs.arshadshah.com/kit](https://docs.arshadshah.com/kit/)                                    |
 | Ask a question or share an idea                    | [GitHub Discussions](https://github.com/arshad-shah/kit/discussions)                          |
 | Report a bug                                       | [New bug report](https://github.com/arshad-shah/kit/issues/new?template=bug_report.md)        |
 | Request a feature                                  | [New feature request](https://github.com/arshad-shah/kit/issues/new?template=feature_request.md) |
@@ -13,7 +13,7 @@
 
 ## Before opening an issue
 
-1. Check the [docs](https://kit.arshadshah.com) — the question may already be answered.
+1. Check the [docs](https://docs.arshadshah.com/kit/) — the question may already be answered.
 2. Search [existing issues](https://github.com/arshad-shah/kit/issues?q=is%3Aissue) and [discussions](https://github.com/arshad-shah/kit/discussions) to avoid duplicates.
 3. Reproduce against the latest published version of the affected package.
 

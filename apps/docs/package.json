@@ -4,18 +4,7 @@
 	"private": true,
 	"type": "module",
 	"scripts": {
-		"dev": "astro dev",
-		"build": "pnpm gen:api && pnpm gen:brand && astro build",
-		"preview": "astro preview",
-		"gen:api": "node ./scripts/generate-api-docs.mjs",
-		"gen:brand": "node ./scripts/generate-brand.mjs",
-		"typecheck": "astro check"
-	},
-	"dependencies": {
-		"@astrojs/check": "0.9.9",
-		"@astrojs/starlight": "^0.39.2",
-		"astro": "^6.3.1",
-		"sharp": "^0.33.5"
+		"gen:api": "node ./scripts/generate-api-docs.mjs"
 	},
 	"devDependencies": {
 		"@arshad-shah/fetch-kit": "workspace:*",

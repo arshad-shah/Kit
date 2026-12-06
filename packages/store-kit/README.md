@@ -55,7 +55,7 @@ const { setUser } = useUser.getState();
 
 ## Documentation
 
-[https://kit.arshadshah.com/store-kit](https://kit.arshadshah.com/store-kit)
+[https://docs.arshadshah.com/kit/store-kit/overview/](https://docs.arshadshah.com/kit/store-kit/overview/)
 
 ## License
 

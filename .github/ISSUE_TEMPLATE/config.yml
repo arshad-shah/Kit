@@ -7,5 +7,5 @@ contact_links:
     url: https://github.com/arshad-shah/kit/security/advisories/new
     about: Private disclosure channel. Please do NOT report security issues in public Issues.
   - name: Documentation
-    url: https://kit.arshadshah.com
+    url: https://docs.arshadshah.com/kit/
     about: Read the docs before filing an issue.

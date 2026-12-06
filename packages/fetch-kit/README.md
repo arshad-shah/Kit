@@ -156,7 +156,7 @@ function Me() {
 
 ## Documentation
 
-[https://kit.arshadshah.com/fetch-kit](https://kit.arshadshah.com/fetch-kit)
+[https://docs.arshadshah.com/kit/fetch-kit/overview/](https://docs.arshadshah.com/kit/fetch-kit/overview/)
 
 ## License
 

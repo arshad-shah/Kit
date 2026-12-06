@@ -3,7 +3,7 @@
 Foundation packages for side projects, each independently versioned and publishable to npm.
 
 [![CI](https://github.com/arshad-shah/kit/actions/workflows/ci.yml/badge.svg)](https://github.com/arshad-shah/kit/actions/workflows/ci.yml)
-[![Docs](https://img.shields.io/badge/docs-kit.arshadshah.com-2f9e6f)](https://kit.arshadshah.com)
+[![Docs](https://img.shields.io/badge/docs-docs.arshadshah.com%2Fkit-2f9e6f)](https://docs.arshadshah.com/kit/)
 
 ## Packages
 
@@ -16,7 +16,7 @@ Foundation packages for side projects, each independently versioned and publisha
 
 Each package can be used on its own. They compose cleanly when combined - fetch-kit can take a log-kit `Logger` for telemetry, config-kit can take one for source-load diagnostics, but neither has a hard dependency.
 
-[Read the docs →](https://kit.arshadshah.com)
+[Read the docs →](https://docs.arshadshah.com/kit/)
 
 ## Why this exists
 
@@ -33,9 +33,9 @@ Every side project hits the same plumbing in the first week: state that survives
 │   ├── log-kit/
 │   └── config-kit/
 ├── apps/
-│   └── docs/                # Astro Starlight docs site
+│   └── docs/                # API reference generator for docs.arshadshah.com/kit
 ├── .changeset/              # Release notes
-└── .github/workflows/       # CI, release, docs deploy, mutation testing
+└── .github/workflows/       # CI, release, mutation testing
 ```
 
 ## Development
@@ -48,7 +48,7 @@ pnpm build               # build every package
 pnpm lint                # Biome check
 pnpm typecheck           # tsc --noEmit across packages
 pnpm size                # enforce bundle size budgets
-pnpm docs:dev            # run the docs site locally
+pnpm docs:api            # regenerate the API reference pages
 ```
 
 ## Contributing

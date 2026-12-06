@@ -10,7 +10,7 @@
 		"url": "git+https://github.com/arshad-shah/kit.git",
 		"directory": "packages/fetch-kit"
 	},
-	"homepage": "https://kit.arshadshah.com/fetch-kit",
+	"homepage": "https://docs.arshadshah.com/kit/fetch-kit/overview/",
 	"bugs": "https://github.com/arshad-shah/kit/issues",
 	"type": "module",
 	"sideEffects": false,
@@ -84,7 +84,7 @@
 		"tsup": "8.5.1",
 		"typescript": "5.7.2",
 		"vitest": "3.2.6",
-		"zod": "3.25.76",
+		"zod": "4.6.7",
 		"zustand": "5.0.13"
 	},
 	"size-limit": [

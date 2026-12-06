@@ -104,7 +104,7 @@ const config = await loadConfig({
 
 ## Documentation
 
-[https://kit.arshadshah.com/config-kit](https://kit.arshadshah.com/config-kit)
+[https://docs.arshadshah.com/kit/config-kit/overview/](https://docs.arshadshah.com/kit/config-kit/overview/)
 
 ## License
 

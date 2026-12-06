@@ -2,8 +2,9 @@
 /**
  * Generate API reference markdown from JSDoc using TypeDoc.
  *
- * Output goes to src/content/docs/<package>/api/, which Starlight picks up
- * automatically via the autogenerate directive in astro.config.mjs.
+ * Output goes to src/content/docs/<package>/api/. The arshad-shah/docs repo
+ * (`pnpm sync kit`) runs this script and copies that output into
+ * docs.arshadshah.com/kit/, where Starlight picks it up.
  *
  * Two transforms run after TypeDoc finishes:
  *
@@ -78,7 +79,8 @@ for (const pkg of PACKAGES) {
 		// typedoc-plugin-markdown and aren't in TypeDoc's core option types, so the
 		// literal is cast to keep them while satisfying the checker.
 		/** @type {Partial<import("typedoc").TypeDocOptions>} */ ({
-			entryPoints: pkg.entryPoints,
+			// TypeDoc rejects Windows backslash separators in entry points.
+			entryPoints: pkg.entryPoints.map((p) => p.split("\\").join("/")),
 			tsconfig: pkg.tsconfig,
 			plugin: ["typedoc-plugin-markdown"],
 			out: outDir,
