@@ -1,10 +1,17 @@
 # @arshad-shah/log-kit
 
+## 1.1.1
+
+### Patch Changes
+
+- [#95](https://github.com/arshad-shah/Kit/pull/95) [`1cd3cfb`](https://github.com/arshad-shah/Kit/commit/1cd3cfb82063ead153b96bbce224a83f9dd8e61f) Thanks [@arshad-shah](https://github.com/arshad-shah)! - Point the package homepage and README links at the new documentation home, https://docs.arshadshah.com/kit/. The old kit.arshadshah.com addresses redirect there.
+
 ## 1.1.0
 
 ### Minor Changes
 
 - [#46](https://github.com/arshad-shah/Kit/pull/46) [`24ef603`](https://github.com/arshad-shah/Kit/commit/24ef60343fdc3b966d8d3a21ecf622f63e268fb9) Thanks [@arshad-shah](https://github.com/arshad-shah)! - Add the hooks needed to wrap log-kit underneath a host logger (CLIs, build tools) without smuggling data through `context`.
+
   - **`log(input)`**: a full-control structured log method exposing first-class `meta` (host passthrough log-kit never reads), `kind` (presentation tag for badges, e.g. `success`), and `args` (printf-style) — alongside `level`, `message`, and `context`.
   - **Record fields**: `LogRecord` gains optional `scope`, `kind`, `meta`, and `args`. Only attached when present, so existing records are unchanged.
   - **Named / scoped child loggers**: `child(name)` and `child(name, context)` nest a string scope (`app:manifest`) that transports render as a prefix. New `scope` / `scopeSeparator` config.
@@ -31,6 +38,7 @@
   Tiny structured logger with pluggable transports and perf markers. Zero runtime dependencies, zero peers.
 
   Public surface (stable from this release):
+
   - `createLogger({ level, transports, context?, onTransportError? })` — typed logger with `trace`/`debug`/`info`/`warn`/`error`/`fatal` levels. Levels collapse to four canonical buckets when shipped to Datadog (no `fatal` channel there).
   - **Child loggers**: `logger.child({ requestId, userId })` produces a logger whose context is merged into every record. Children inherit `level`, `transports`, and `onTransportError` from the parent.
   - **Perf markers**: `const end = logger.mark("server.boot"); end({ port: 3000 })` emits a structured record with `durationMs`. Markers are cheap (`performance.now()`-based) and tree-shakeable.

@@ -1,5 +1,11 @@
 # @arshad-shah/fetch-kit
 
+## 1.0.4
+
+### Patch Changes
+
+- [#95](https://github.com/arshad-shah/Kit/pull/95) [`1cd3cfb`](https://github.com/arshad-shah/Kit/commit/1cd3cfb82063ead153b96bbce224a83f9dd8e61f) Thanks [@arshad-shah](https://github.com/arshad-shah)! - Point the package homepage and README links at the new documentation home, https://docs.arshadshah.com/kit/. The old kit.arshadshah.com addresses redirect there.
+
 ## 1.0.3
 
 ### Patch Changes
@@ -31,6 +37,7 @@
   Typed `fetch` client with retries, timeouts, schema validation, response caching, request deduplication, GraphQL, and React hooks. Zero runtime dependencies; React and Zod are optional peers.
 
   Public surface (stable from this release):
+
   - `createClient({ baseUrl, timeout?, retry?, auth?, headers?, cache?, dedupe?, hooks? })` — typed factory returning `.get` / `.post` / `.put` / `.patch` / `.delete` / `.head` / `.options` / `.graphql` / `.invalidate` / `.clearCache`.
   - **All HTTP verbs are first-class**, including `HEAD` and `OPTIONS`. `HEAD` is treated as a safe/idempotent read (eligible for cache + dedupe like `GET`).
   - **Retries**: `retry: { attempts, backoff: "exponential" | "linear" | (attempt) => ms, retryOn?: (err, attempt) => boolean }`. Default policy retries idempotent methods on network errors and 5xx with exponential backoff and jitter.

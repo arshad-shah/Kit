@@ -1,5 +1,11 @@
 # @arshad-shah/store-kit
 
+## 1.0.4
+
+### Patch Changes
+
+- [#95](https://github.com/arshad-shah/Kit/pull/95) [`1cd3cfb`](https://github.com/arshad-shah/Kit/commit/1cd3cfb82063ead153b96bbce224a83f9dd8e61f) Thanks [@arshad-shah](https://github.com/arshad-shah)! - Point the package homepage and README links at the new documentation home, https://docs.arshadshah.com/kit/. The old kit.arshadshah.com addresses redirect there.
+
 ## 1.0.3
 
 ### Patch Changes
@@ -31,6 +37,7 @@
   A typed Zustand factory with persistence, versioned migrations, and devtools baked in. Designed as a leaf package: no runtime dependency on the other kits, no internal coupling.
 
   Public surface (stable from this release):
+
   - `createStore({ name, initial, actions, persist?, onError?, devtools? })` — typed store factory. `state` and `actions` are type-narrowed end-to-end; selectors keep their inferred return types.
   - **Persistence**: `persist: { storage: "local" | "session" | StorageLike, version, migrate? }`. Storage is pluggable — `localStorage` / `sessionStorage` are detected at runtime, and any object that implements `getItem` / `setItem` / `removeItem` works (memory shim, AsyncStorage adapter, etc.).
   - **Schema-validated migrations**: a `migrate` map keyed by source version returns the next-shape state. Hydration validates the envelope (`{ v, state }`) and refuses to write into a newer schema than the runtime knows about.
