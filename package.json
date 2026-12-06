@@ -32,14 +32,14 @@
 		"clean": "pnpm -r exec rm -rf dist node_modules .turbo coverage && rm -rf node_modules"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "1.9.4",
-		"@changesets/changelog-github": "0.5.1",
-		"@changesets/cli": "2.31.0",
-		"@types/node": "22.18.13",
-		"publint": "0.3.16",
-		"tsup": "8.5.1",
-		"typescript": "5.7.2",
-		"vitest": "3.2.6"
+		"@biomejs/biome": "2.6.10",
+		"@changesets/changelog-github": "2.0.1",
+		"@changesets/cli": "3.1.0",
+		"@types/node": "26.6.11",
+		"publint": "0.3.25",
+		"tsup": "9.0.0",
+		"typescript": "7.0.2",
+		"vitest": "5.1.2"
 	},
 	"pnpm": {
 		"onlyBuiltDependencies": ["@biomejs/biome", "esbuild", "sharp"]
