@@ -1,10 +1,20 @@
 # @arshad-shah/config-kit
 
+## 2.0.1
+
+### Patch Changes
+
+- [#95](https://github.com/arshad-shah/Kit/pull/95) [`1cd3cfb`](https://github.com/arshad-shah/Kit/commit/1cd3cfb82063ead153b96bbce224a83f9dd8e61f) Thanks [@arshad-shah](https://github.com/arshad-shah)! - Point the package homepage and README links at the new documentation home, https://docs.arshadshah.com/kit/. The old kit.arshadshah.com addresses redirect there.
+
+- Updated dependencies [[`1cd3cfb`](https://github.com/arshad-shah/Kit/commit/1cd3cfb82063ead153b96bbce224a83f9dd8e61f)]:
+  - @arshad-shah/log-kit@1.1.1
+
 ## 2.0.0
 
 ### Minor Changes
 
 - [#46](https://github.com/arshad-shah/Kit/pull/46) [`b953e09`](https://github.com/arshad-shah/Kit/commit/b953e0945fdb1f10204d6bbe0ce65a23061b59a4) Thanks [@arshad-shah](https://github.com/arshad-shah)! - Add support for module-based config (nested objects, arrays, functions), not just flat env maps.
+
   - **Structured sources** (`StructuredSource`): a source whose `load()` returns an arbitrary nested object. config-kit skips string-coercion and value-redaction for these and deep-merges them.
   - **`configFileSource({ name })`**: a built-in source that discovers, imports, and returns the default export of a `*.config.{ts,js,mjs,cjs,json}` file. Walks up from `cwd`, first match wins, missing file is soft. Accepts a custom `load` so you can compile TS/ESM on the fly (esbuild/jiti) without config-kit depending on a compiler.
   - **`objectSource(values)`**: the structured counterpart to `staticSource` — a nested defaults layer that participates in the deep merge.
@@ -43,6 +53,7 @@
   Typed config loader: env vars, `.env` files, and remote sources merged with schema validation. Zero direct coupling to the other kits.
 
   Public surface (stable from this release):
+
   - `loadConfig({ schema, sources, onSourceError? })` — async loader. Returns a strongly-typed config inferred from the Zod schema (or any object with a compatible `.parse()` method). Sources are merged in declaration order; later sources win.
   - **Built-in sources**:
     - `processEnvSource()` — reads `process.env`.
